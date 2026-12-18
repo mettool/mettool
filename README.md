@@ -1,6 +1,1 @@
-## 🚀 Sobre mi
 🔭 Técnico en Conectividad y Redes, sysadmin, aficionado a la electrónica, la impresión 3D y en mis tiempos libres me dedico a la necromancia de hardware retro...
-
-
-## 🛠 Skills
-Javascript, HTML, CSS, Bootstrap, Python, Django, Linux, MySQL, PostgreSQL, MariaDB, Proxmox, Bash, Apache, y algo de C y sus derivados...
